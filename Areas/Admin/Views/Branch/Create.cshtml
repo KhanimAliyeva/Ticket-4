@@ -1,0 +1,23 @@
+﻿@using Ticket4.Models
+@using Ticket4.ViewModels.Branch
+
+@model BranchVM
+
+<div class="container">
+    <div class="row">
+
+        <form method="post" enctype="multipart/form-data" asp-action="Create">
+            <div asp-validation-summary="All"></div>
+            <div class="form-group">
+                <label asp-for="Name">Name</label>
+                <input type="text" class="form-control" placeholder="Name" asp-for="Name">
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="btn btn-secondary">Create</button>
+            </div>
+
+
+        </form>
+    </div>
+</div>

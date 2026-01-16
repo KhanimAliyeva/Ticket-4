@@ -1,0 +1,655 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\visual studio 2025\\Ticket4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\views\\employee\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\views\\employee\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\views\\branch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\views\\branch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\views\\branch\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\views\\branch\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\views\\branch\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\views\\branch\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\viewmodels\\employee\\employeeupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:viewmodels\\employee\\employeeupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\viewmodels\\employee\\employeecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:viewmodels\\employee\\employeecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\viewmodels\\employee\\employeegetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:viewmodels\\employee\\employeegetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\viewmodels\\branch\\branchvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:viewmodels\\branch\\branchvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\helpers\\extensionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:helpers\\extensionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\configurations\\branchconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:configurations\\branchconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\ticket4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:ticket4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\viewmodels\\uservm\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:viewmodels\\uservm\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\viewmodels\\uservm\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:viewmodels\\uservm\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\migrations\\20260115201830_init1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:migrations\\20260115201830_init1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|d:\\visual studio 2025\\ticket4\\migrations\\20260115200933_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696732BA-E4AF-4CF1-A0AD-F8797BF7BC44}|Ticket4.csproj|solutionrelative:migrations\\20260115200933_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T05:40:06.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T05:39:47.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAIwEoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:54:20.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:19:07.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T03:28:37.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:27:13.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:26:47.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T19:35:28.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Branch\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Branch\\Index.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Branch\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Branch\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T03:49:09.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeUpdateVM.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\ViewModels\\Employee\\EmployeeUpdateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Employee\\EmployeeUpdateVM.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\ViewModels\\Employee\\EmployeeUpdateVM.cs",
+              "RelativeToolTip": "ViewModels\\Employee\\EmployeeUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:47:53.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Branch\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Branch\\Update.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Branch\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Branch\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T04:02:48.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Branch\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Branch\\Create.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Branch\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Branch\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T04:25:04.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwCYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T20:19:15.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeCreateVM.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\ViewModels\\Employee\\EmployeeCreateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Employee\\EmployeeCreateVM.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\ViewModels\\Employee\\EmployeeCreateVM.cs",
+              "RelativeToolTip": "ViewModels\\Employee\\EmployeeCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:48:03.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployeeGetVM.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\ViewModels\\Employee\\EmployeeGetVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Employee\\EmployeeGetVM.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\ViewModels\\Employee\\EmployeeGetVM.cs",
+              "RelativeToolTip": "ViewModels\\Employee\\EmployeeGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:46:43.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BranchController.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Controllers\\BranchController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\BranchController.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Controllers\\BranchController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\BranchController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAEgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T03:48:59.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:10:49.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BranchVM.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\ViewModels\\Branch\\BranchVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Branch\\BranchVM.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\ViewModels\\Branch\\BranchVM.cs",
+              "RelativeToolTip": "ViewModels\\Branch\\BranchVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:28:42.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T20:11:53.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T20:12:20.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T03:28:13.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAI4CAAAAAAAAAAAcwPECAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T20:10:57.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAANAAAAAAAAAAAAD4vy4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T20:11:42.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20260115201830_Init1.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Migrations\\20260115201830_Init1.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260115201830_Init1.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Migrations\\20260115201830_Init1.cs",
+              "RelativeToolTip": "Migrations\\20260115201830_Init1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:18:30.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ExtensionMethods.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Helpers\\ExtensionMethods.cs",
+              "RelativeDocumentMoniker": "Helpers\\ExtensionMethods.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Helpers\\ExtensionMethods.cs",
+              "RelativeToolTip": "Helpers\\ExtensionMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:25:56.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20260115200933_Init.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Migrations\\20260115200933_Init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260115200933_Init.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Migrations\\20260115200933_Init.cs",
+              "RelativeToolTip": "Migrations\\20260115200933_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:09:34.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Context\\AppDbContext.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:29:44.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BranchConfiguration.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Configurations\\BranchConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\BranchConfiguration.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Configurations\\BranchConfiguration.cs",
+              "RelativeToolTip": "Configurations\\BranchConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:08:28.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EmployeeConfiguration.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\EmployeeConfiguration.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeToolTip": "Configurations\\EmployeeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:03:19.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\ViewModels\\UserVM\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\UserVM\\RegisterVM.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\ViewModels\\UserVM\\RegisterVM.cs",
+              "RelativeToolTip": "ViewModels\\UserVM\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:57:30.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\ViewModels\\UserVM\\LoginVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\UserVM\\LoginVM.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\ViewModels\\UserVM\\LoginVM.cs",
+              "RelativeToolTip": "ViewModels\\UserVM\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:57:20.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Models\\Branch.cs",
+              "RelativeDocumentMoniker": "Models\\Branch.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Models\\Branch.cs",
+              "RelativeToolTip": "Models\\Branch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:28:12.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Models\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Common\\BaseEntity.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Models\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:28:06.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:27:53.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Ticket4.csproj",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Ticket4.csproj",
+              "RelativeDocumentMoniker": "Ticket4.csproj",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Ticket4.csproj",
+              "RelativeToolTip": "Ticket4.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-15T19:46:14.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-15T19:37:43.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Models\\AppUser.cs",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Models\\AppUser.cs",
+              "RelativeToolTip": "Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:28:20.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\Ticket4\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\Ticket4\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T19:27:40.967Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
